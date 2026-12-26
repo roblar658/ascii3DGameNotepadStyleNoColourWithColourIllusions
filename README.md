@@ -10,6 +10,8 @@ Med mikroskopisk skriftstørrelse (`3 px` standard, justerbart ned til `2 px`) o
 <img width="959" height="569" alt="image" src="https://github.com/user-attachments/assets/6f9e9c6c-f19d-4fc1-9f72-17e6250aa0d6" />
 <img width="956" height="557" alt="image" src="https://github.com/user-attachments/assets/cabf805e-c186-4c7d-b5b3-05ba77828ad6" />
 <img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/21ca435b-7bac-4bac-8de3-2b9b4b00fbc8" />
+<img width="958" height="545" alt="image" src="https://github.com/user-attachments/assets/dfed87ee-1d53-4c89-b771-f1bbe4a0a86b" />
+
 
 ## Funksjoner
 
