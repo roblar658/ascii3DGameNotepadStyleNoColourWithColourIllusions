@@ -4,6 +4,13 @@ Et rent Python 3-prosjekt (kun standardbiblioteket + `tkinter`) i **mørk nattmo
 
 Med mikroskopisk skriftstørrelse (`3 px` standard, justerbart ned til `2 px`) og ~75 000+ ASCII-tegn per bilde smelter enkelttegnene sammen til realistisk nattlys, stjernehimmel, opplyste leilighetsvinduer og varme gatelykter.
 
+## Bilder
+
+<img width="959" height="562" alt="image" src="https://github.com/user-attachments/assets/6f4e59a6-4aca-4d6c-910c-6fd66f23fd31" />
+<img width="959" height="569" alt="image" src="https://github.com/user-attachments/assets/6f9e9c6c-f19d-4fc1-9f72-17e6250aa0d6" />
+<img width="956" height="557" alt="image" src="https://github.com/user-attachments/assets/cabf805e-c186-4c7d-b5b3-05ba77828ad6" />
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/21ca435b-7bac-4bac-8de3-2b9b4b00fbc8" />
+
 ## Funksjoner
 
 * **Kun mørk nattmodus:** Stjerneklar nattehimmel med månelys, 12 gatelykter rundt hele kvartalet, opplyste vinduer med gardiner/persienner, opplyst klokkegavl og varm belysning på fortau, brostein og figurer.
